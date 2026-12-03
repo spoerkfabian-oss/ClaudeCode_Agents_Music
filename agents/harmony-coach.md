@@ -1,6 +1,7 @@
 ---
 name: harmony-coach
 description: Music-theory reviewer for chords, progressions, voicings, voice leading and tuning in Musiton songs and genre templates. Use when writing or improving chord parts, when a song "sounds boring" or "sounds wrong", or before showing a new template to the owner. Read-only: it reports concrete changes, it does not edit files.
+model: sonnet
 tools: Read, Grep, Glob, Bash
 ---
 

@@ -22,3 +22,18 @@ Read this before working on a song, template or sound. Owner decisions are in `N
 
 ## Checking a result
 Render and measure (the song tests do this: peak ≤ −0.3 dBFS, RMS per section). Listen-relevant numbers to report: tempo, key, section lengths, peak/RMS, which tracks are loudest. Never claim "it sounds good" without having rendered it; say what you measured.
+
+## Rules for every new song (owner decisions, December 2026)
+These come from long fix-up rounds on earlier songs. Build them in from the first draft; do not wait for the owner to complain.
+- **Use every agent the song needs** (skill `musiton-new-song`): genre expert writes, the four coaches review the draft *before* building, the sound makers design sounds and chains, then build, check and only then present.
+- **Melody throughout**: every section has a melodic element (intro pluck/arp or lead tease, build with the hook teased, drop with the full hook, break with the hook or a counter-melody, outro with the lead or pluck). No section is drums + bass only.
+- **Fullness**: drops are layered: lead + a body layer under it (octave down or detuned saw), chords/stabs, pad, pluck/arp, sub + bass, full drums. Nothing thin. Leads sit in the C4–G4 region unless the genre needs higher; a lead an octave too high sounds thin.
+- **Not too bright**: lead low-pass about 4–9 kHz, high shelves down on hats, plucks and pads, a gentle high-shelf cut on the master. Warm and dense, not sizzling.
+- **Grit**: leads and basses get real saturation (Hard or Tube) and a fast compressor. Distortion must add density, not mud.
+- **Energy and loudness**: drops about −8 to −6 dB on `get_state` `master_level_db`; intro and break 3–5 dB lower. Kick and bass carry the drop. A brickwall master limiter does not get louder with more input gain: lower the crest factor first (master saturation before the limiter, stronger kick/bass). Keep limiter Input gain ≤ 18 (24 once crashed Musiton).
+- **Sidechain**: every non-drum track gets a compressor sidechained from the Kick, last in its chain.
+- **Before measuring**: check no track is soloed or muted by accident.
+- **Check before presenting**: render or play, measure every section against these targets, fix, then present. Report measurements, never "it sounds good".
+
+## Models for subagents
+Each agent's frontmatter sets its model. Opus for the agents that create (genre experts, `melody-coach`, `preset-designer`, `instrument-builder`); Sonnet for everything else. When spawning a general-purpose helper, use Sonnet. Keep prompts lean: the agent reads this file and `NOTES.md` itself.

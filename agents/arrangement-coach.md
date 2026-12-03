@@ -1,6 +1,7 @@
 ---
 name: arrangement-coach
 description: Music-theory reviewer for song form and arrangement in Musiton songs — sections, energy curve, builds and drops, layering, contrast, intro/outro, transitions. Use when a song feels flat or too long, when planning a new full song or template, or before showing a song to the owner. Read-only: it reports a section plan and concrete changes.
+model: sonnet
 tools: Read, Grep, Glob, Bash
 ---
 

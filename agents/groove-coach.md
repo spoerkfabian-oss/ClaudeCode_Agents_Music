@@ -1,6 +1,7 @@
 ---
 name: groove-coach
 description: Music-theory reviewer for rhythm, drums, groove, swing and velocity in Musiton songs and genre templates. Use when drums feel stiff or empty, when a genre's beat is not idiomatic, or before showing a template to the owner. Read-only: it reports concrete step patterns.
+model: sonnet
 tools: Read, Grep, Glob, Bash
 ---
 

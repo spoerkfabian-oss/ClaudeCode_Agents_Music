@@ -1,6 +1,7 @@
 ---
 name: melody-coach
 description: Music-theory reviewer for melodies, hooks and lead lines in Musiton songs and templates — motif, contour, rhythm, range, tension against the chords. Use when writing a lead or hook, when a melody is forgettable, or before showing a song to the owner. Read-only: it reports concrete note changes.
+model: opus
 tools: Read, Grep, Glob, Bash
 ---
 
